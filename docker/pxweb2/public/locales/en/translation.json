@@ -1,10 +1,10 @@
 {
   "common": {
-    "title": "PxWeb 2.0",
+    "title": "StatsBank 2.0",
     "header": {
-      "logo": "PxWeb 2.0",
+      "logo": "StatsBank 2.0",
       "logo_alt": "To the front page",
-      "language_selector": "Språk/Language"
+      "language_selector": "Language"
     },
     "errors": {
       "not_found": {
@@ -26,7 +26,7 @@
     "skip_to_main": "Skip to main content",
     "footer": {
       "language_header": "Language",
-      "copyright": "© Copyright PxTools",
+      "copyright": "© Copyright Ghana Statistical Service",
       "top_button_text": "To the top"
     },
     "generic_buttons": {
@@ -46,7 +46,7 @@
       "error": "Error:"
     },
     "status_messages": {
-      "welcome": "Welcome to the new PxWeb 2.0! We're still improving to help you find and use the numbers you need 📊✨",
+      "welcome": "Welcome to the new StatsBank 2.0! We're still improving to help you find and use the numbers you need 📊✨",
       "drawer_view": "Graph display is under construction.",
       "drawer_save_file": "More file formats are in the works.",
       "drawer_save_api": "Feature for API query is under construction.",
@@ -61,12 +61,12 @@
     }
   },
   "start_page": {
-    "header": "Welcome to PxWeb 2.0",
-    "ingress": "Looking for the perfect table? Use the search field and filters to dig into the numbers you need. Whether you're hunting for trends, facts, or just an oddly satisfying dataset, PxWeb 2.0 has your back.",
-    "more_about_label": "More about PxWeb 2.0",
+    "header": "Welcome to StatsBank 2.0",
+    "ingress": "Discover official statistics for Ghana with ease. Use the search field and filters to explore datasets from the Ghana Statistical Service—supporting policy, research, planning, and informed decision-making through StatsBank 2.0.",
+    "more_about_label": "More about StatsBank 2.0",
     "more_about_text": "More about Text EN",
     "result_hidden_header": "Result",
-    "search_label": "Search in PxWeb 2.0",
+    "search_label": "Search in StatsBank 2.0",
     "search_placeholder": "Search for table names or variables",
     "filter": {
       "button": "Filter",
@@ -316,12 +316,12 @@
       }
     },
     "footer": {
-      "description": "On this site you can follow as Statistics Sweden (SCB) and Statistics Norway (SSB) are building a new and more user-friendly interface for PxWeb.",
-      "descriptionLink": "Read more about the project on Github",
+      "description": "On this site you can explore official statistics produced by the Ghana Statistical Service through the new and improved StatsBank 2.0 platform, designed to provide a more user-friendly experience for data access and analysis.",
+      "descriptionLink": "Read more about the StatsBank 2.0 project",
       "contact": "Contact",
-      "projectLeader": "Project leader",
-      "scrumMaster": "Scrum master",
-      "copyright": "Copyright © 2024 Statistics Sweden and Statistics Norway"
+      "projectLeader": "Project Lead",
+      "scrumMaster": "Scrum Master",
+      "copyright": "Copyright © 2025 Ghana Statistical Service"
     }
   },
   "date": {
